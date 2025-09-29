@@ -1,0 +1,2 @@
+C:/Users/bbear/source/repos/BlockForge/build/CMakeFiles/CMakeScratch/TryCompile-ew9mdn/CMakeFiles/cmTC_6e767.dir
+C:/Users/bbear/source/repos/BlockForge/build/CMakeFiles/CMakeScratch/TryCompile-ew9mdn/CMakeFiles/ALL_BUILD.dir
